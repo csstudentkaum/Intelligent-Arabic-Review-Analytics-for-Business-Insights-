@@ -33,8 +33,23 @@ The project used Arabic customer reviews collected from different companies. Fro
 | Test set | 500 (10%) |
 | Sentiment classes | 2 (positive, negative) |
 
-The dataset features listed in the presentation are review text, rating, and company.
+We used the [Arabic Company Reviews (عربي)](https://www.kaggle.com/dsv/4225259) dataset, published on Kaggle in 2022.
 
+**Reference:**
+
+Fahd Seddik, Marwan Salah, Abanoub Samir, Jack Mahfouz, Mohamed Galal, Abdelrahman Aymen, Youssef Amr, George Bassem, Mohamed Khairy, Ahmed Taha, Laila Hamdy, Ahmed Mahmoud, Mahmoud Hesham, Mohamed Ali, Lojain Wail, Bassel Essam, and Fouad Ahmed. (2022). *Arabic Company Reviews (عربي)* [Dataset]. Kaggle. https://doi.org/10.34740/KAGGLE/DSV/4225259
+
+**BibTeX:**
+
+```bibtex
+@misc{fahd_seddik_marwan_salah_abanoub_samir_jack_mahfouz_mohamed_galal_abdelrahman_aymen_youssef_amr_george_bassem_mohamed_khairy_ahmed_taha_et_al__2022,
+    title={Arabic Company Reviews (عربي)},
+    url={https://www.kaggle.com/dsv/4225259},
+    DOI={10.34740/KAGGLE/DSV/4225259},
+    publisher={Kaggle},
+    author={Fahd Seddik and Marwan Salah and Abanoub Samir and Jack Mahfouz and Mohamed Galal and Abdelrahman Aymen and Youssef Amr and George Bassem and Mohamed khairy and Ahmed taha and Laila Hamdy and Ahmed Mahmoud and Mahmoud Hesham and Mohamed Ali and Lojain Wail and Bassel Essam and Fouad Ahmed},
+    year={2022}
+}
 ### Data Preprocessing
 
 The final dataset was cleaned through the following steps:
