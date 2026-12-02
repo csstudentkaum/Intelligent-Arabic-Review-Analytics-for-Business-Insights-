@@ -33,7 +33,8 @@ The project used Arabic customer reviews collected from different companies. Fro
 | Test set | 500 (10%) |
 | Sentiment classes | 2 (positive, negative) |
 
-We used the [Arabic Company Reviews (عربي)](https://www.kaggle.com/dsv/4225259) dataset, published on Kaggle in 2022.
+
+
 
 ### Data Preprocessing
 
@@ -46,6 +47,9 @@ The final dataset was cleaned through the following steps:
 5. **Advanced cleaning:** Corrected manually identified mislabeled reviews and removed noisy, unintelligible, and very short text.
 
 The final dataset contains 5,000 balanced reviews, with 2,500 positive and 2,500 negative examples.
+
+We used the [Arabic Company Reviews (عربي)](https://www.kaggle.com/dsv/4225259) dataset, published on Kaggle in 2022.
+
 
 ## Model Training
 
